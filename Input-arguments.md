@@ -41,7 +41,7 @@ The `nneg` parameter forces slip in a given direction to be of a single sign. Va
 ### Total Variation Regularization
     triinvx(..., 'tvr', tvrflag);
 
-The `tvr` parameter uses Total Variation Regularization (TVR) as the slip estimation method rather than the default linear least squares estimation subject to Laplacian smoothing. When value `tvrflag` is set to true, TVR will be used, and it can be used in conjunction with the `lock` and `nneg` parameters. 
+The `tvr` parameter uses Total Variation Regularization (TVR) as the slip estimation method rather than the default linear least squares estimation subject to Laplacian smoothing. When value `tvrflag` is set to true, TVR will be used, and it can be used in conjunction with the `lock` and `nneg` parameters. This option requires [CVX Matlab package](http://cvxr.com/cvx/) to be installed and set up.
 
 ### Output format
     triinvx(..., 'outstruct', outflag);
