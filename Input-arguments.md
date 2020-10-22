@@ -46,4 +46,4 @@ The `tvr` parameter uses Total Variation Regularization (TVR) as the slip estima
 ### Output format
     triinvx(..., 'outstruct', outflag);
 
-The `outstruct` parameter specifies the format for output arguments. If value `outflag` is set to true, variables will be [output as structures](/Output-arguments/).
+The `outstruct` parameter specifies the format for output arguments. If value `outflag` is set to true, variables will be [output as structures](../output-arguments).
