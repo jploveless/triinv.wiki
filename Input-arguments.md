@@ -28,14 +28,22 @@ where:
 
 Optional arguments are specified as parameter, value pairs in any order following the required arguments: 
 
+### Edge locking
     triinvx(..., 'lock', edgelock);
 
 The `lock` parameter forces slip to be zero on the elements lining the edges of mesh entities. Value `edgelock` is a _q_-by-3 binary array, with each row specifying edge locking constraints for the corresponding mesh entity. Each column of `edgelock` is ordered as [top, bottom, sides], and a 1 entry will force zero slip along that edge while a 0 places no constraint on that edge's slip. 
 
+### Slip sense constraints
     triinvx(..., 'nneg', nonneg);
 
 The `nneg` parameter forces slip in a given direction to be of a single sign. Value `nonneg` is a _q_-by-2 array, with each row specifying the sign of slip enforced for the corresponding mesh entity. Each column of `nonneg` is ordered as [strike-slip, dip-slip], and a -1 entry forces negative (dextral, normal) slip, a 1 forces positive (sinistral, reverse) slip, and a 0 imposes no constraint on the slip sense. 
 
+### Total Variation Regularization
     triinvx(..., 'tvr', tvrflag);
 
 The `tvr` parameter uses Total Variation Regularization (TVR) as the slip estimation method rather than the default linear least squares estimation subject to Laplacian smoothing. When value `tvrflag` is set to true, TVR will be used, and it can be used in conjunction with the `lock` and `nneg` parameters. 
+
+### Output format
+    triinvx(..., 'outstruct', outflag);
+
+The `outstruct` parameter specifies the format for output arguments. If value `outflag` is set to true, variables will be [output as structures](/output-arguments/).
