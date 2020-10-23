@@ -27,7 +27,7 @@ Or, [if `outstruct` was set to true](../input-arguments#output-format), `pred` i
 * `sxx`, `syy`, `szz`, `sxy`, `sxz`, `syz` for stress tensor components
 
 ### Matrix of partial derivatives
-The matrix of partial derivatives relating unit slip on TDEs to displacement and stress at observation coordinates can be output as well, so that it can be [reused in a problem of the same geometry](../input-arguments#using-pre-calculated-partial-derivatives) (i.e. no changes to either TDE geometry or observation coordinates) but with different estimation conditions (such as regularization method/weight).
+The matrix of partial derivatives relating unit slip on TDEs to displacement and stress at observation coordinates can be output as well, so that it can be [reused in a problem of the same geometry](../wiki/input-arguments#using-pre-calculated-partial-derivatives) (i.e. no changes to either TDE geometry or observation coordinates) but with different estimation conditions (such as regularization method/weight).
 
     [u, pred, gsave] = triinvx(...);
 
