@@ -46,9 +46,9 @@ The `tvr` parameter uses Total Variation Regularization (TVR) as the slip estima
 ### Output format
     triinvx(..., 'outstruct', outflag);
 
-The `outstruct` parameter specifies the format for output arguments. If value `outflag` is set to true, variables will be [output as structures](../output-arguments).
+The `outstruct` parameter specifies the format for output arguments. If value `outflag` is set to true, variables will be [output as structures](../wiki/output-arguments).
 
 ### Using pre-calculated partial derivatives
     triinvx(..., 'partials', g);
 
-The `partials` parameter allows input of a pre-calculated matrix of partial derivatives. Value `g` is a matrix, potentially [output from a previous run of `triinvx`](../output-arguments#Matrix-of-partial-derivatives), of size `(3*numDisp + 6*numStress)`-by-`(3*numTDE)`, where `numDisp` is the number of displacement observation coordinates, `numStress` is the number of stress observation coordinates, and `numTDE` is the total number of TDEs. 
+The `partials` parameter allows input of a pre-calculated matrix of partial derivatives. Value `g` is a matrix, potentially [output from a previous run of `triinvx`](../wiki/output-arguments#Matrix-of-partial-derivatives), of size `(3*numDisp + 6*numStress)`-by-`(3*numTDE)`, where `numDisp` is the number of displacement observation coordinates, `numStress` is the number of stress observation coordinates, and `numTDE` is the total number of TDEs. 
