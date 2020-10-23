@@ -51,4 +51,4 @@ The `outstruct` parameter specifies the format for output arguments. If value `o
 ### Using pre-calculated partial derivatives
     triinvx(..., 'partials', g);
 
-The `partials` parameter allows input of a pre-calculated matrix of partial derivatives. Value `g` is a matrix, potentially [output from a previous run of `triinvx`](../output-arguments), of size `(3*numDisp + 6*numStress)`-by-`(3*numTDE)`, where `numDisp` is the number of displacement observation coordinates, `numStress` is the number of stress observation coordinates, and `numTDE` is the total number of TDEs. 
+The `partials` parameter allows input of a pre-calculated matrix of partial derivatives. Value `g` is a matrix, potentially [output from a previous run of `triinvx`](../output-arguments#Matrix-of-partial-derivatives), of size `(3*numDisp + 6*numStress)`-by-`(3*numTDE)`, where `numDisp` is the number of displacement observation coordinates, `numStress` is the number of stress observation coordinates, and `numTDE` is the total number of TDEs. 
