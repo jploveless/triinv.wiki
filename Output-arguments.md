@@ -23,6 +23,12 @@ Or, [if `outstruct` was set to true](../input-arguments#output-format), `pred` i
 * `eastVel`, `northVel`, `upVel` for displacement components
 * `sxx`, `syy`, `szz`, `sxy`, `sxz`, `syz` for stress tensor components
 
+The matrix of partial derivatives relating unit slip on TDEs to displacement and stress at observation coordinates can be output as well, so that it can be reused in a problem of the same geometry (i.e. no changes to either TDE geometry or observation coordinates) but with different estimation conditions (such as regularization method/weight).
+
+    [u, pred, gsave] = triinvx(...);
+
+will output `gsave` as a matrix of size `(3*numDisp + 6*numStress)`-by-`(3*numTDE)`, where `numDisp` is the number of displacement observation coordinates, `numStress` is the number of stress observation coordinates, and `numTDE` is the total number of TDEs. 
+
 ## Visualizing results
 
 The included function `meshview.m` allows for visualization of the estimated slip distribution:
