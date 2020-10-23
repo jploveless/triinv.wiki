@@ -8,7 +8,7 @@ As the main purpose of triinvx.m is to estimate a slip distribution, the first o
 
 returns slip components to `u` as a column vector, with slip components for a single element arranged as `[strike; dip; tens]`, with sign conventions defined below. 
 
-Or, [if `outstruct` was set to true](../input-arguments#output-format), `u` is returned as a structure with fields:
+Or, [if `outstruct` was set to true](../wiki/input-arguments#output-format), `u` is returned as a structure with fields:
 
 * `strike`: Strike slip (Sinistral is positive)
 * `dip`: Dip slip (zero for vertical elements) (Reverse is positive)
@@ -21,7 +21,7 @@ Predicted displacements and stress can also be output for comparison with the co
 
 also returns variable `pred` as a column vector combining displacement and stress components, ordered `[eastVel; northVel; upVel]` for all displacement coordinates, then vertically concatenated with `[sxx; syy; szz; sxy; sxz; syz]` for all stress coordinates. 
 
-Or, [if `outstruct` was set to true](../input-arguments#output-format), `pred` is returned as a structure with fields:
+Or, [if `outstruct` was set to true](../wiki/input-arguments#output-format), `pred` is returned as a structure with fields:
 
 * `eastVel`, `northVel`, `upVel` for displacement components
 * `sxx`, `syy`, `szz`, `sxy`, `sxz`, `syz` for stress tensor components
