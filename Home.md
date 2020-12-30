@@ -10,4 +10,4 @@ Various constraints can be imposed on the estimation, including Laplacian smooth
 
     u = triinvx(p, s, beta);
 
-where __p__ is a structure containing information about the triangular dislocation elements, __s__ is a structure containing the constraining data, and __beta__ defines the weighting of regularization applied in the slip estimation. Information about these and optional input arguments can be found on the [inputs](../Input-arguments) page. Slip is returned to the vector __u__; see the [outputs](../Output-arguments) page for details about its structure and other output arguments. 
+where __p__ is a structure containing information about the triangular dislocation elements, __s__ is a structure containing the constraining data, and __beta__ defines the weighting of regularization applied in the slip estimation. Information about these and optional input arguments can be found on the [inputs](../wiki/Input-arguments) page. Slip is returned to the vector __u__; see the [outputs](../wiki/Output-arguments) page for details about its structure and other output arguments. 
